@@ -1,0 +1,35 @@
+# Dominic Studio Agent Roadmap
+
+## Version 1
+
+Input:
+
+G:\My Drive\Dominic Art Practice\00 Inbox
+
+Supported files:
+
+- txt
+- md
+- pdf
+- docx
+
+Outputs:
+
+- Weekly Summary
+- Masterfile Index
+
+Features:
+
+1. Read new notes.
+2. Extract text.
+3. Tag themes.
+4. Tag projects.
+5. Create summary.
+
+No automation yet.
+Run manually.
+
+Goal:
+
+Reduce studio administration.
+Increase visibility of recurring themes.
